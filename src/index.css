@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Prata&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+/* Global Scrollbar Styles - Base */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 #f1f5f9;
+}
+
+*::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #cbd5e1 0%, #94a3b8 100%);
+    border-radius: 10px;
+    border: 2px solid #f1f5f9;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #94a3b8 0%, #64748b 100%);
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ========================================== */
+/* SIDEBAR SCROLLBAR - Always Dark Theme */
+/* ========================================== */
+.sidebar-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #475569 #1e293b;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-track {
+    background: #1e293b;
+    border-radius: 10px;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #475569 0%, #64748b 100%);
+    border-radius: 10px;
+    border: 1px solid #334155;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #64748b 0%, #94a3b8 100%);
+}
+
+/* ========================================== */
+/* DYNAMIC MAIN SCROLLBAR COLORS */
+/* ========================================== */
+
+/* Emerald (Default / Employee / Invoice) */
+.scrollbar-emerald .main-scrollbar {
+    scrollbar-color: #34d399 #f1f5f9;
+}
+
+.scrollbar-emerald .main-scrollbar::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #34d399 0%, #10b981 100%);
+}
+
+.scrollbar-emerald .main-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #10b981 0%, #059669 100%);
+}
+
+/* Orange (Purchase) */
+.scrollbar-orange .main-scrollbar {
+    scrollbar-color: #fb923c #f1f5f9;
+}
+
+.scrollbar-orange .main-scrollbar::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #fb923c 0%, #f97316 100%);
+}
+
+.scrollbar-orange .main-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #f97316 0%, #ea580c 100%);
+}
+
+/* Violet (Inventory) */
+.scrollbar-violet .main-scrollbar {
+    scrollbar-color: #a78bfa #f1f5f9;
+}
+
+.scrollbar-violet .main-scrollbar::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #a78bfa 0%, #8b5cf6 100%);
+}
+
+.scrollbar-violet .main-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #8b5cf6 0%, #7c3aed 100%);
+}
+
+/* Blue (Financials) */
+.scrollbar-blue .main-scrollbar {
+    scrollbar-color: #60a5fa #f1f5f9;
+}
+
+.scrollbar-blue .main-scrollbar::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #60a5fa 0%, #3b82f6 100%);
+}
+
+.scrollbar-blue .main-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #3b82f6 0%, #2563eb 100%);
+}
+
+/* Rose (Sale) */
+.scrollbar-rose .main-scrollbar {
+    scrollbar-color: #fb7185 #f1f5f9;
+}
+
+.scrollbar-rose .main-scrollbar::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #fb7185 0%, #f43f5e 100%);
+}
+
+.scrollbar-rose .main-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #f43f5e 0%, #e11d48 100%);
+}
+
+/* ========================================== */
+/* ANIMATIONS */
+/* ========================================== */
+@keyframes fade-in-up {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fade-in-up 0.4s ease-out forwards;
+}
+
+@keyframes blob {
+    0% {
+        transform: translate(0px, 0px) scale(1);
+    }
+
+    33% {
+        transform: translate(30px, -50px) scale(1.1);
+    }
+
+    66% {
+        transform: translate(-20px, 20px) scale(0.9);
+    }
+
+    100% {
+        transform: translate(0px, 0px) scale(1);
+    }
+}
+
+.animate-blob {
+    animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+    animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+    animation-delay: 4s;
+}
